@@ -1,0 +1,20 @@
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    password: root@123
+    url: jdbc:mysql://localhost:3306/jwt
+    username: root
+  jpa:
+    show-sql: true
+
+    hibernate:
+      ddl-auto: update
+  application:
+    name: jwt
+  logging:
+    level:
+      org.springframework.security: DEBUG
+  token:
+    secret: "357638792F423F4428472B4B6250655368566D597133743677397A2443264629"
+  main:
+    allow-circular-references: true
